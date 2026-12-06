@@ -1,0 +1,9 @@
+{
+  "id": "test-2026-12-06",
+  "active": true,
+  "title": "KotVPN скоро в App Store",
+  "text": "Наше приложение вот-вот появится в App Store!\n\nСледите за новостями в нашем Telegram-боте — там первыми расскажем о выходе и новых серверах.",
+  "button": { "title": "Открыть бота", "url": "https://t.me/kotvpn_bot" },
+  "dismissible": true,
+  "platforms": ["ios"]
+}
